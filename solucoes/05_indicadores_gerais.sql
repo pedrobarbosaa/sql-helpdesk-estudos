@@ -8,13 +8,11 @@ USE HelpDeskTI;
 GO
 
 /* RACIOCÍNIO
-   - Quais tabelas preciso?
-   - Quais colunas/filtros/agrupamentos?
-   - Como vou conferir se o resultado está certo?
+  A diretoria pediu um painel com números consolidados do ano. Nada de listas: só os totais.
 */
 
 -- ---------------------------------------------------------------------
--- Item a)
+-- Item a) 
 -- ---------------------------------------------------------------------
 
 
