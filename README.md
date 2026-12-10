@@ -44,7 +44,7 @@ Para resetar a base, basta rodar os quatro scripts de novo.
 | 03 | Ordenando e removendo duplicatas | ORDER BY, DISTINCT, TOP | ✅ |
 | 04 | Manutenção de dados | INSERT, UPDATE, DELETE, transações | ✅ |
 | 05 | Indicadores gerais | COUNT, SUM, AVG, MIN, MAX | ✅ |
-| 06 | Agrupando padrões | GROUP BY, HAVING | ⬜ |
+| 06 | Agrupando padrões | GROUP BY, HAVING | ✅ |
 | 07 | Relatório de chamados | INNER JOIN | ⬜ |
 | 08 | Encontrando o que falta | LEFT JOIN, COALESCE | ⬜ |
 | 09 | Desempenho e SLA | DATEDIFF, CASE | ⬜ |
